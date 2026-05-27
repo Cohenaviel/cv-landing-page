@@ -15,7 +15,7 @@ const STATS = [
 
 const EXPERIENCE = [
   {
-    title: 'Technical Program Manager — Infrastructure & Digital Transformation',
+    title: 'Technical Program Manager: Infrastructure & Digital Transformation',
     org: 'Enterprise Technology Division · Government Sector',
     period: '2022 — Present',
     bullets: [
@@ -43,16 +43,16 @@ const EXPERIENCE = [
 
 const EDUCATION = [
   {
+    icon: '🎓', color: 'purple', type: 'degree',
+    degree: 'B.A Social Sciences & Cyber, "Magen" Program',
+    school: 'Bar-Ilan University',
+    year: '2022 — 2024',
+  },
+  {
     icon: '🎓', color: 'blue', type: 'degree',
     degree: 'M.Sc Engineering and Management',
     school: 'Afeka College of Engineering',
     year: '2024 — 2026',
-  },
-  {
-    icon: '🎓', color: 'purple', type: 'degree',
-    degree: 'B.A Social Sciences & Cyber — "Magen" Program',
-    school: 'Bar-Ilan University',
-    year: '2022 — 2024',
   },
   {
     icon: '📜', color: 'cyan', type: 'certs',
@@ -94,7 +94,7 @@ const AI_TOOLS = [
 const PROJECTS = [
   {
     name: 'IP Converge Program',
-    desc: 'Multi-year digital transformation for high-bandwidth infrastructure services, integrating cutting-edge network technologies.',
+    desc: 'Multi-year digital transformation for high-bandwidth infrastructure services, integrating cutting-edge networking technologies and communications solutions.',
     impact: '💼 Managed full procurement cycle with ₪100M+ budget — on time, under budget',
     tags: ['Network Architecture', 'Digital Transformation', 'Agile'],
     link: 'https://www.linkedin.com/in/aviel-cohen-143423200/',
@@ -186,6 +186,10 @@ export default function App() {
 
   async function handleSubmit(e) {
     e.preventDefault()
+    if (!supabase) {
+      setSubmitState('error')
+      return
+    }
     setSubmitState('loading')
     const { data, error } = await supabase.from('contacts').insert([
       { name: form.name, email: form.email, message: form.message },
@@ -229,30 +233,31 @@ export default function App() {
               <div className="hero-badge">Available for Opportunities</div>
               <div className="hero-badge hero-badge--alt">Open to Relocation</div>
               <div className="hero-badge hero-badge--violet">🎯 PM | PMO</div>
+              <div className="hero-badge hero-badge--green">⚡ Available Immediately</div>
             </div>
 
             <h1 className="hero-name">Aviel<br /><span>Cohen</span></h1>
 
             <p className="hero-role">
               Project Manager · Technology &amp; Infrastructure
-              <span className="hero-role-sub">Driving digital transformation in complex environments</span>
+              <span className="hero-role-sub">Delivered ₪100M+ infrastructure &amp; technology programs · Agile · Government Sector</span>
             </p>
 
             <p className="hero-prop">
-              6+ years managing complex technology programs &nbsp;·&nbsp; Financial Management &amp; Analysis &nbsp;·&nbsp; Available immediately
+              6+ years managing complex technology programs &nbsp;·&nbsp; Financial Management &amp; Analysis
             </p>
 
             <p className="hero-desc">
               Results-driven Project Manager with 4+ years leading high-budget infrastructure and technology
-              programs. Proven track record in Agile delivery, cross-functional team leadership, and digital
-              transformation. Seeking a PM or Technical Program Manager role in hi-tech.
+              programs. Proven track record in Agile delivery, cross-functional team leadership and digital
+              transformation. Seeking a PM or Technical Program Manager role in Hi-Tech.
             </p>
 
             <div className="hero-actions">
               <a href="#contact-form" className="btn-primary"><IconMail /> Get in Touch</a>
               <a href="#experience" className="btn-ghost">View Experience</a>
               <a href="https://www.linkedin.com/in/aviel-cohen-143423200/" target="_blank" rel="noopener noreferrer" className="btn-icon" title="LinkedIn"><IconLinkedIn /></a>
-              <a href="#" className="btn-icon" title="GitHub"><IconGitHub /></a>
+              <a href="https://github.com/Cohenaviel" target="_blank" rel="noopener noreferrer" className="btn-icon" title="GitHub"><IconGitHub /></a>
             </div>
           </div>
 
@@ -415,10 +420,6 @@ export default function App() {
             <div>
               <div className="section-label reveal">Contact</div>
               <h2 className="section-title reveal" style={{ marginBottom: 16 }}>Let's <em>Connect</em></h2>
-              <p className="contact-desc reveal">
-                Actively seeking PM / TPM roles in hi-tech. Available for interviews immediately.
-                Response within 24 hours guaranteed.
-              </p>
               <div className="contact-items reveal">
                 <a href="mailto:Cohenaviel96@Gmail.com" className="contact-item">
                   <div className="contact-icon"><IconMail size={18} /></div>
@@ -436,9 +437,9 @@ export default function App() {
                   <div className="contact-icon"><IconLinkedIn size={18} /></div>
                   <span>linkedin.com/in/aviel-cohen-143423200</span>
                 </a>
-                <a href="#" className="contact-item">
+                <a href="https://github.com/Cohenaviel" target="_blank" rel="noopener noreferrer" className="contact-item">
                   <div className="contact-icon"><IconGitHub size={18} /></div>
-                  <span>github.com/avielcohen</span>
+                  <span>github.com/Cohenaviel</span>
                 </a>
               </div>
             </div>
@@ -454,7 +455,7 @@ export default function App() {
               ) : (
                 <>
                   {submitState === 'error' && (
-                    <div className="form-error">Something went wrong. Please try again or email directly.</div>
+                    <div className="form-error">שגיאה בשליחה — אנא פנה ישירות למייל: <a href="mailto:Cohenaviel96@Gmail.com" style={{color:'inherit',textDecoration:'underline'}}>Cohenaviel96@Gmail.com</a></div>
                   )}
                   <div className="form-group">
                     <label htmlFor="cf-name">Name</label>
