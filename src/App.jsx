@@ -7,36 +7,35 @@ import { supabase } from './lib/supabase'
 // ─── DATA ─────────────────────────────────────────────────────────────────────
 
 const STATS = [
-  { num: '6',    suffix: '+',  label: 'Years Experience' },
-  { num: '10',   suffix: '+',  label: 'Major Projects' },
-  { num: '₪100', suffix: 'M+', label: 'Budget Managed' },
-  { num: '7',    suffix: '+',  label: 'Certifications' },
+  { num: '6',  suffix: '+', label: 'Years Experience' },
+  { num: '10', suffix: '+', label: 'Concurrent Projects' },
+  { lines: ['$20M+', '₪50M+'], label: 'Budget Managed' },
+  { num: '8',  suffix: '+', label: 'Vendors & Partners' },
 ]
 
 const EXPERIENCE = [
   {
-    title: 'Technical Program Manager: Infrastructure & Digital Transformation',
+    title: 'Program Manager, “Erez” Program',
     org: 'Enterprise Technology Division · Government Sector',
     period: '2022 — Present',
     bullets: [
-      'Led infrastructure, encryption, and networking projects managing budgets exceeding ₪100M in collaboration with security and technology experts.',
-      'Directed a multi-year IP Converge technology program driving digital transformation for high-bandwidth services.',
-      'Built and managed cross-functional teams of 15+ engineers, vendors, and security experts across simultaneous programs.',
-      'Conducted risk assessments and mitigation planning across 3 concurrent high-priority projects.',
-      'Developed and presented executive dashboards and status reports to senior leadership.',
-      'Authored RFI, RFP, and SOW documents for civilian vendor procurement and R&D startup collaborations.',
-      'Reduced project delivery time by ~20% through Agile sprint planning and weekly stakeholder syncs.',
+      'Manage 10+ concurrent projects across networks and communications, data center infrastructure, control systems and encryption, from requirements and planning through implementation, across multiple sites and 8+ vendors.',
+      'Use Agile and Waterfall methodologies according to project type, risk and complexity.',
+      'Implemented a unit-wide project management platform and introduced sprint-based planning, replacing fragmented tracking with one shared workflow.',
+      'Lead a multi-year IP network modernization and convergence program, migrating high-bandwidth services to a new communications architecture across multiple sites.',
+      'Manage program budgets exceeding $20M and ₪50M, including annual planning, procurement forecasting, lifecycle cost (LCC) analysis and risk prioritization.',
+      'Led three R&D projects with startups in quantum computing, encryption and resilience, defining technical requirements, HLDs and product specifications, including the design of a management platform for one of the solutions.',
+      'Oversee the unit\'s finance and project portfolio, including resource allocation, budgeting and portfolio planning.',
+      'Built dashboards, roadmaps and procurement documents, including RFI, RFP and SOW, used for project tracking, vendor selection and management decisions.',
     ],
   },
   {
-    title: 'Technology Operations Manager',
+    title: 'System Operational Commander',
     org: 'Enterprise Technology Division · Government Sector',
     period: '2020 — 2022',
     bullets: [
-      'Headed technological and operational initiatives ensuring system preparedness and efficiency.',
-      'Oversaw implementation of new systems and upgrades across all departments.',
-      'Led cross-organizational projects with multiple units in the field of communications.',
-      'Spearheaded the groundbreaking "Expanding Bandwidth in the Field" initiative.',
+      'Led technical and operational projects to maintain intelligence system readiness, including new system rollouts and upgrades across departments.',
+      'Led projects with other units, including a communications bandwidth expansion initiative.',
     ],
   },
 ]
@@ -44,15 +43,15 @@ const EXPERIENCE = [
 const EDUCATION = [
   {
     icon: '🎓', color: 'purple', type: 'degree',
-    degree: 'B.A Social Sciences & Cyber, "Magen" Program',
+    degree: 'B.A in Social Sciences & Cyber, "Magen" Program',
     school: 'Bar-Ilan University',
     year: '2022 — 2024',
   },
   {
     icon: '🎓', color: 'blue', type: 'degree',
-    degree: 'M.Sc Engineering and Management',
+    degree: 'M.Sc. in Engineering and Management',
     school: 'Afeka College of Engineering',
-    year: '2024 — 2026',
+    year: 'Expected 2026',
   },
   {
     icon: '📜', color: 'cyan', type: 'certs',
@@ -68,19 +67,19 @@ const EDUCATION = [
 ]
 
 const SKILL_GROUPS = [
-  { label: 'Project Management', tags: ['Agile / Scrum', 'Sprint Planning', 'Gantt Charts', 'Risk Management', 'LCC Management', 'RFI / RFP / SOW'] },
-  { label: 'PM Tools',           tags: ['Clarity', 'Monday.com', 'MS Project', 'Jira', 'Confluence', 'Word / Excel / PowerPoint'] },
-  { label: 'Technical',          tags: ['Networking & Encryption', 'CCNA', 'Data Analysis (R)', 'Dashboard Development', 'UI Design'] },
-  { label: 'Leadership',         tags: ['Team Leadership', 'R&D with Startups', 'Budget Management', 'Crisis Management', 'Product Management'] },
+  { label: 'Program Management', tags: ['Portfolio Management', 'Stakeholder Management', 'Agile / Scrum', 'Risk Management', 'Budget & Procurement', 'LCC'] },
+  { label: 'Technology',         tags: ['Network Infrastructure', 'IP Networking', 'Telecommunications', 'Data Centers', 'Encryption', 'Control Systems'] },
+  { label: 'Delivery',           tags: ['RFI / RFP / SOW', 'HLD', 'Technical Specifications', 'Vendor Management', 'Roadmaps', 'R&D'] },
+  { label: 'Tools',              tags: ['Clarity', 'MS Project', 'Monday.com', 'Excel', 'PowerPoint', 'R'] },
 ]
 
 const BARS = [
-  { label: 'Project Management',      level: 'Expert',    width: '95%' },
-  { label: 'Agile / Scrum',           level: 'Advanced',  width: '90%' },
-  { label: 'Networking & Encryption', level: 'Advanced',  width: '85%' },
-  { label: 'Budget & Finance',        level: 'Advanced',  width: '88%' },
-  { label: 'Data Analysis (R)',        level: 'Proficient',width: '75%' },
-  { label: 'R&D Leadership',          level: 'Advanced',  width: '82%' },
+  { label: 'Program & Portfolio Management', level: 'Expert',     width: '95%' },
+  { label: 'Agile / Scrum',                  level: 'Advanced',   width: '88%' },
+  { label: 'Networks & Infrastructure',      level: 'Advanced',   width: '85%' },
+  { label: 'Budget & Finance',               level: 'Advanced',   width: '88%' },
+  { label: 'Data Analysis (R)',              level: 'Proficient', width: '75%' },
+  { label: 'R&D Leadership',                 level: 'Advanced',   width: '82%' },
 ]
 
 const AI_TOOLS = [
@@ -93,24 +92,24 @@ const AI_TOOLS = [
 
 const PROJECTS = [
   {
-    name: 'IP Converge Program',
-    desc: 'Multi-year digital transformation for high-bandwidth infrastructure services, integrating cutting-edge networking technologies and communications solutions.',
-    impact: '💼 Managed full procurement cycle with ₪100M+ budget — on time, under budget',
-    tags: ['Network Architecture', 'Digital Transformation', 'Agile'],
+    name: 'IP Network Modernization & Convergence',
+    desc: 'Multi-year program migrating high-bandwidth communications services onto a new network architecture across multiple sites.',
+    impact: '💼 Planning, procurement and deployment managed end to end',
+    tags: ['Network Architecture', 'Infrastructure Modernization', 'Agile'],
     link: 'https://www.linkedin.com/in/aviel-cohen-143423200/',
   },
   {
-    name: 'Intelligence Dashboard System',
-    desc: 'Designed and implemented real-time operational dashboards for multi-project tracking and strategic decision-making.',
-    impact: '💼 Led cross-functional team of 15+ across 3 simultaneous programs with zero critical delays',
-    tags: ['Data Analysis (R)', 'UI/UX Design', 'Decision Support'],
+    name: 'Unit-Wide Project Management Platform',
+    desc: 'Implemented a new project management platform and introduced sprint-based planning across the portfolio, replacing fragmented tracking with one shared workflow.',
+    impact: '💼 Adopted across 10+ concurrent projects',
+    tags: ['Process Design', 'Agile Transformation', 'Portfolio Management'],
     link: 'https://www.linkedin.com/in/aviel-cohen-143423200/',
   },
   {
-    name: 'Field Bandwidth Expansion',
-    desc: 'Groundbreaking initiative expanding bandwidth capacity in Field units, improving operational effectiveness.',
-    impact: '💼 End-to-end financial planning & vendor management from RFI to delivery',
-    tags: ['Infrastructure', 'Networking', 'R&D Leadership'],
+    name: 'R&D Partnerships with Startups',
+    desc: 'Led three R&D projects with startups in quantum computing, encryption and resilience, taking each from technical requirements through HLDs and product specifications.',
+    impact: '💼 Includes the design of a management platform for one of the solutions',
+    tags: ['R&D Leadership', 'HLD & Specifications', 'Startups'],
     link: 'https://www.linkedin.com/in/aviel-cohen-143423200/',
   },
 ]
@@ -232,15 +231,15 @@ export default function App() {
             <div className="hero-badges">
               <div className="hero-badge">Available for Opportunities</div>
               <div className="hero-badge hero-badge--alt">Open to Relocation</div>
-              <div className="hero-badge hero-badge--violet">🎯 PM | PMO</div>
+              <div className="hero-badge hero-badge--violet">🎯 Program Manager</div>
               <div className="hero-badge hero-badge--green">⚡ Available Immediately</div>
             </div>
 
             <h1 className="hero-name">Aviel<br /><span>Cohen</span></h1>
 
             <p className="hero-role">
-              Project Manager · Technology &amp; Infrastructure
-              <span className="hero-role-sub">Delivered ₪100M+ infrastructure &amp; technology programs · Agile · Government Sector</span>
+              Program Manager · Infrastructure, Networks &amp; Technology Programs
+              <span className="hero-role-sub">Managing $20M+ · ₪50M+ infrastructure &amp; technology programs · Agile · Government Sector</span>
             </p>
 
             <p className="hero-prop">
@@ -248,9 +247,11 @@ export default function App() {
             </p>
 
             <p className="hero-desc">
-              Results-driven Project Manager with 4+ years leading high-budget infrastructure and technology
-              programs. Proven track record in Agile delivery, cross-functional team leadership and digital
-              transformation. Seeking a PM or Technical Program Manager role in Hi-Tech.
+              Program Manager with 6+ years of leadership experience in infrastructure and technology delivery.
+              Currently managing a portfolio of 10+ concurrent projects across networks and communications, data
+              center infrastructure, control systems and encryption, alongside R&amp;D partnerships with startups
+              in quantum computing, encryption and resilience. Seeking a Program Manager or Technical Program
+              Manager role in Hi-Tech.
             </p>
 
             <div className="hero-actions">
@@ -280,7 +281,11 @@ export default function App() {
           <div className="hero-stats-inner">
             {STATS.map((s) => (
               <div className="stat" key={s.label}>
-                <div className="stat-num">{s.num}<span>{s.suffix}</span></div>
+                {s.lines ? (
+                  <div className="stat-num stat-num--split">{s.lines.join(' · ')}</div>
+                ) : (
+                  <div className="stat-num">{s.num}<span>{s.suffix}</span></div>
+                )}
                 <div className="stat-label">{s.label}</div>
               </div>
             ))}
@@ -429,10 +434,6 @@ export default function App() {
                   <div className="contact-icon">📱</div>
                   <span>050-9962456</span>
                 </a>
-                <div className="contact-item">
-                  <div className="contact-icon">📍</div>
-                  <span>Herzliya, Israel</span>
-                </div>
                 <a href="https://www.linkedin.com/in/aviel-cohen-143423200/" target="_blank" rel="noopener noreferrer" className="contact-item">
                   <div className="contact-icon"><IconLinkedIn size={18} /></div>
                   <span>linkedin.com/in/aviel-cohen-143423200</span>
