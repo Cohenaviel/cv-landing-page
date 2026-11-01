@@ -23,7 +23,7 @@ const EXPERIENCE = [
       'Use Agile and Waterfall methodologies according to project type, risk and complexity.',
       'Implemented a unit-wide project management platform and introduced sprint-based planning, replacing fragmented tracking with one shared workflow.',
       'Lead a multi-year IP network modernization and convergence program, migrating high-bandwidth services to a new communications architecture across multiple sites.',
-      'Manage program budgets exceeding $20M and ₪50M, including annual planning, procurement forecasting, lifecycle cost (LCC) analysis and risk prioritization.',
+      'Direct program budgets exceeding $20M and ₪50M, including annual planning, procurement forecasting, lifecycle cost (LCC) analysis and risk prioritization.',
       'Led three R&D projects with startups in quantum computing, encryption and resilience, defining technical requirements, HLDs and product specifications, including the design of a management platform for one of the solutions.',
       'Oversee the unit\'s finance and project portfolio, including resource allocation, budgeting and portfolio planning.',
       'Built dashboards, roadmaps and procurement documents, including RFI, RFP and SOW, used for project tracking, vendor selection and management decisions.',
